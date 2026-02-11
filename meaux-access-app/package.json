@@ -10,7 +10,7 @@
     "lint": "next lint"
   },
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.490.0",
+    "@aws-sdk/client-s3": "^3.987.0",
     "@daily-co/daily-js": "^0.50.0",
     "@octokit/rest": "^20.0.0",
     "@radix-ui/react-dialog": "^1.0.5",
